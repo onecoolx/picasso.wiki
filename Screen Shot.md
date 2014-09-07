@@ -1,11 +1,11 @@
-alpha blending
+**### alpha blending**
 ![](http://picasso-graphic.googlecode.com/files/flowers.png)
 
-svg rendering
+**### svg rendering**
 ![](http://picasso-graphic.googlecode.com/files/tiger.png)
 
-gis maps
+**### gis maps**
 ![](http://picasso-graphic.googlecode.com/files/gis.png)
 
-instrument
+**### instrument**
 ![](http://picasso-graphic.googlecode.com/files/clock.png)
